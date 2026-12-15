@@ -79,6 +79,64 @@ body.sticky-bottom-footer {
   line-height: 1.45;
 }
 
+.activity-poster-trigger {
+  width: 100%;
+  border: 0;
+  border-top: 1px solid rgba(15, 23, 42, 0.06);
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+}
+
+.activity-poster-trigger span {
+  display: block;
+}
+
+.activity-poster {
+  max-width: calc(100% - 2rem);
+  max-height: 90vh;
+  max-height: 90dvh;
+  overflow: auto;
+  padding: 0.55rem;
+  border: 1px solid var(--hkust-border-soft);
+  border-radius: 0.85rem;
+  background: var(--global-card-bg-color);
+  box-shadow: 0 16px 48px rgba(15, 23, 42, 0.24);
+}
+
+.activity-poster::backdrop {
+  background: rgba(15, 23, 42, 0.36);
+}
+
+.activity-poster-actions {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 0.35rem;
+}
+
+.activity-poster-close {
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  border: 1px solid var(--hkust-border-soft);
+  border-radius: 50%;
+  background: var(--global-card-bg-color);
+  color: var(--global-text-color);
+  font-size: 1.35rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.activity-poster img {
+  display: block;
+  width: min(34rem, calc(100vw - 4rem));
+  height: auto;
+  max-width: 100%;
+  margin-inline: auto;
+}
+
 .container {
   max-width: $max-content-width;
 }

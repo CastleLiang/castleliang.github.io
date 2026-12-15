@@ -32,7 +32,6 @@
     {"name": "Wei Chen", "cohort": 2023, "affiliation": "Ocean University of China", "image": "assets/img/mentoring/wei-chen.jpg", "research": "ST Data Mining, LLM", "link": "https://onedean.github.io/"},
     {"name": "Xixuan Hao", "cohort": 2023, "affiliation": "The University of Hong Kong", "image": "assets/img/mentoring/xixuan-hao.jpg", "research": "Urban Multimodal Learning", "link": "https://skyerhxx.github.io/xxhao.github.io/"},
     {"name": "Weichuang Li", "cohort": 2023, "affiliation": "CityU", "image": "assets/img/mentoring/weichuang-li.jpg", "research": "Computer Vision", "link": "https://waytron.net/"},
-    {"name": "Xusen Guo", "cohort": 2023, "affiliation": "Sun Yat-sen University", "image": "assets/img/mentoring/xusen-guo.jpg", "research": "Intelligent Transportation", "link": "https://scholar.google.com/citations?user=cPCLgxAAAAAJ&hl=en"},
     {"name": "Jiaxi Hu", "cohort": 2024, "affiliation": "CityU", "image": "assets/img/mentoring/jiaxi-hu.jpg", "research": "Sequential Learning, LLM", "link": "https://scholar.google.com/citations?user=TUzje_sAAAAJ&hl=zh-CN"},
     {"name": "Yongzi Yu", "cohort": 2024, "affiliation": "Beijing Institute of Technology", "research": "Industrial AI, LLM Agent"},
     {"name": "Siru Zhong", "cohort": 2024, "affiliation": "HKUST(GZ)", "image": "assets/img/mentoring/siru-zhong.jpg", "research": "ST Foundation Models", "link": "https://siruzhong.github.io/"},
@@ -43,7 +42,8 @@
     {"name": "Junjie Qiu", "cohort": 2026, "affiliation": "SUSTech", "image": "assets/img/mentoring/junjie-qiu.jpg", "research": "TSFM, World Models", "link": "https://jayjunjieqiu.github.io/"}
   ],
   "doctoral_alumni": [
-    {"name": "Lingzheng Zhang", "role": "Research Scientist", "organization": "Huawei", "affiliation": "USTC", "link": "https://orcid.org/0009-0000-3985-1724"}
+    {"name": "Lingzheng Zhang", "role": "Research Scientist", "organization": "Huawei", "affiliation": "USTC", "link": "https://orcid.org/0009-0000-3985-1724"},
+    {"name": "Xusen Guo", "role": "Postdoc", "organization": "HK PolyU", "image": "assets/img/mentoring/xusen-guo.jpg", "link": "https://scholar.google.com/citations?user=cPCLgxAAAAAJ&hl=en"}
   ],
   "masters": [
     {"name": "Lan Huang", "cohort": 2024, "affiliation": "SCAU", "image": "assets/img/mentoring/huang-lan.png", "research": "HPC"},

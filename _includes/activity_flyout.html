@@ -1,13 +1,32 @@
 <aside class="activity-flyout" aria-label="Recent activities">
   <div class="activity-flyout-inner">
     <div class="activity-flyout-kicker">Recent Activities</div>
+    <a class="activity-flyout-item" href="https://www.citymind.top/urgent-2027/">
+      <div class="activity-flyout-title">URGENT Workshop @ ICDE 2027</div>
+      <div class="activity-flyout-meta">Submitted by Jan 22, 2027</div>
+    </a>
+    <button type="button" class="activity-flyout-item activity-poster-trigger" id="book-chapter-poster-trigger" aria-haspopup="dialog" aria-controls="book-chapter-poster">
+      <span class="activity-flyout-title">Elsevier Call for Book Chapters</span>
+      <span class="activity-flyout-meta">Abstracts due Jan 5, 2027</span>
+    </button>
+    <a class="activity-flyout-item" href="https://www.frontiersin.org/research-topics/88966/geospatial-foundation-and-world-models-representation-learning-and-applications">
+      <div class="activity-flyout-title">Special Issue on Geo-Foundation & World Models @ Frontiers in Artificial Intelligence</div>
+      <div class="activity-flyout-meta">Manuscripts due Jun 13, 2027</div>
+    </a>
     <a class="activity-flyout-item" href="https://link.springer.com/journal/778/updates/27853170">
       <div class="activity-flyout-title">Special Issue on ST Data @ VLDB Journal</div>
       <div class="activity-flyout-meta">Submitted by Oct 15, 2026</div>
     </a>
-    <a class="activity-flyout-item" href="https://www.mdpi.com/journal/smartcities/special_issues/8685JISWGD">
-      <div class="activity-flyout-title">Special Issue on Urban Computing @ Smart Cities</div>
-      <div class="activity-flyout-meta">Submitted by Nov 30, 2026</div>
-    </a>
   </div>
 </aside>
+<dialog class="activity-poster" id="book-chapter-poster" aria-label="Elsevier Call for Book Chapters poster">
+  <form method="dialog" class="activity-poster-actions">
+    <button type="submit" class="activity-poster-close" aria-label="Close poster" autofocus>&times;</button>
+  </form>
+  <img src="{{ '/assets/img/callforbookchap-bibri.png' | relative_url }}" alt="Elsevier call for book chapters on deep generative and foundation models for environmental sustainability. Abstracts due January 5, 2027." width="1055" height="1491" loading="lazy">
+</dialog>
+<script>
+  document.getElementById('book-chapter-poster-trigger').addEventListener('click', function () {
+    document.getElementById('book-chapter-poster').showModal();
+  });
+</script>
